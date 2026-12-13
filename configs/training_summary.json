@@ -1,0 +1,7 @@
+{
+  "steps": 926,
+  "epochs": 2,
+  "elapsed_seconds": 14901.9,
+  "base_adapter_reused": false,
+  "quantization": "nf4_4bit"
+}

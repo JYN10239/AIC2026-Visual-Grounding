@@ -1,0 +1,7 @@
+transformers>=4.57.0
+accelerate>=1.1
+peft>=0.14
+bitsandbytes>=0.46
+safetensors>=0.4
+Pillow>=10.0
+Jinja2>=3.1
